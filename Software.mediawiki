@@ -1,0 +1,13 @@
+=Software=
+
+This page details the design of the software, the prerequisites and the installation of the software package.
+
+==Design==
+
+This software package aims to implement the decentralized control system for a swarm or fleet of robots for the Multirobot Logistics System.
+
+The software is designed to run in a ROS multimaster environment. This means that each robot, (un)load point and the system interface run a ROS master, and specified topic are synced between these master systems.
+
+==Prerequisites==
+
+==Installation==
