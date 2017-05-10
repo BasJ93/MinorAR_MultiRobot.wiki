@@ -15,4 +15,4 @@ This implementation seeks to avoid using a fleet manager, and gives the robots t
 
 ==Software==
 
-In this implementation of the project, the robots have the autonomy and the authority to make decisions based on the received requests and the data from each other. To this point custom software has been developed which is discussed on the [software | Software] page.
+In this implementation of the project, the robots have the autonomy and the authority to make decisions based on the received requests and the data from each other. To this point custom software has been developed which is discussed on the [[software|Software]] page.
