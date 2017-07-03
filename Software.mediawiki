@@ -2,11 +2,11 @@
 
 This page details the design of the software, the prerequisites and the installation of the software package.
 
-==Design==
+==Overview==
 
 This software package aims to implement the decentralized control system for a swarm or fleet of robots for the Multirobot Logistics System.
 
-The software is designed to run in a ROS multimaster environment. This means that each robot, (un)load point and the system interface run a ROS master, and specified topic are synced between these master systems.
+The software is designed to run in a ROS multimaster environment. This means that each robot, (un)load point and the system interface run a ROS master, and specified topic are synced between these master systems. Using these topics exchange messages containing commands for the robots, e.g. move there and pick up this object, or responses sharing data between the robots, e.g. I have this amount of free space and I'm this far away from that point.
 
 ==Prerequisites==
 
@@ -21,3 +21,6 @@ The software is designed to run in a ROS multimaster environment. This means tha
 *Clone this repository and copy the catkin_ws folder
 *Compile the package in the catkin_ws folder
 
+==Design==
+
+The software is written in C++ and is based on a multi-threaded design. The multi-threading has been chosen to handle the decisions after a message has been received. This to allow multiple messages to be received in rapid succession. The current implementation can result in undefined behaviour as the threads are spun up and left to finish their task. The thread is not reattached to the main thread.
