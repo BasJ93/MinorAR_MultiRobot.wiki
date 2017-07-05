@@ -36,10 +36,12 @@ Based on the [[decision tree | https://github.com/BasJ93/MinorAR_MultiRobot/blob
 Written in C++ and based on a multi-threaded design, the software is build on top of ROS and the turtlebot stack. The multi-threading has been chosen to handle the decisions after a message has been received. This to allow multiple messages to be received in rapid succession. The current implementation can result in undefined behaviour as the threads are spun up and left to finish their task. The thread is not reattached to the main thread.
 
 ==Recommendations==
+===Program===
 
 *Delivering the products to multiple locations is now done by order of the locations, this has to be done according to the distance between the robot and each location and the one who's closest will be first.
 *The program now allows the robot to transfer the products ones with another robot, if the robot has products from three locations or more the robot must be able, if other robots are available, to transfer products more than once.
 *If the robot request to transfer products with another robot, but no robots are available for this, the robot must be able to deliver the products itself.
-*If the robot doesn't have a task, it can go to a predefined location so the robot are more divided around the field. While executing this the robot must be able to receive new commands and must see these as higher priority. So driving to a predefined location always comes last.
-*The product choosing between robots can be optimized. This can be done to let the robots communicate with each other who will take how many of each products and if there is a product that has to be split they tell each other this and compromise who takes how many products for that specific location. 
-*
+*If the robot doesn't have a task, it can go to a predefined location so the robots are more divided around the field. While executing this the robot must be able to receive new commands and must see these as higher a priority. Driving to a predefined location always comes last.
+*The product choosing between robots can be optimized. This can be done to let the robots communicate with each other who will take how many of each product and if there is a product that has to be split they tell each other this and compromise who takes how many products for that specific location.
+
+===Real world test===
