@@ -23,4 +23,6 @@ The software is designed to run in a ROS multimaster environment. This means tha
 
 ==Design==
 
+Based on the [[https://github.com/BasJ93/MinorAR_MultiRobot/blob/master/Documentation/Flowchart_Minor_AR.html | decision tree]], the software has been designed to handle the defined commands. 
+
 The software is written in C++ and is based on a multi-threaded design. The multi-threading has been chosen to handle the decisions after a message has been received. This to allow multiple messages to be received in rapid succession. The current implementation can result in undefined behaviour as the threads are spun up and left to finish their task. The thread is not reattached to the main thread.
