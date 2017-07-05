@@ -11,7 +11,7 @@ This implementation seeks to avoid using a fleet manager, and gives the robots t
 
 ==Hardware==
 
-@TODO
+The hardware design details can be found on the [[hardware|hardware]] page.
 
 ==Software==
 
