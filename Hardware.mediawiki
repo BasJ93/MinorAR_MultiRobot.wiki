@@ -14,7 +14,7 @@ When no carrier is held by one of the grippers, it remains open because of a spr
 
 ![alt text](https://raw.githubusercontent.com/BasJ93/MinorAR_MultiRobot/master/Documentation/Voortgang%20TITS/IMAG0036.jpg "plaatje gripper")!
 
-![alt text](https://raw.githubusercontent.com/BasJ93/MinorAR_MultiRobot/master/Documentation/Voortgang%20TITS/gripper%20test.mp4)
+![alt text](https://raw.githubusercontent.com/BasJ93/MinorAR_MultiRobot/master/Documentation/Voortgang%20TITS/gripper%20test.mp4 "gripper test")
 
 
 ==Storage==
