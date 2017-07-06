@@ -35,7 +35,7 @@ Based on the [[decision tree | https://github.com/BasJ93/MinorAR_MultiRobot/blob
 
 Written in C++ and based on a multi-threaded design, the software is build on top of ROS and the turtlebot stack. The multi-threading has been chosen to handle the decisions after a message has been received. This to allow multiple messages to be received in rapid succession. The current implementation can result in undefined behaviour as the threads are spun up and left to finish their task. The thread is not reattached to the main thread.
 
-For the software code click this link [[software code | https://github.com/BasJ93/MinorAR_MultiRobot/blob/master/Codes/catkin_ws_multirob/src/multirob_test/src/decision_logic.cpp]].
+For the software code click this link : [[software code | https://github.com/BasJ93/MinorAR_MultiRobot/blob/master/Codes/catkin_ws_multirob/src/multirob_test/src/decision_logic.cpp]].
 
 ==Recommendations==
 ===Program===
