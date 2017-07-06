@@ -12,7 +12,7 @@ The gripper was designed to passively secure the carrier. This means there are n
 
 When no carrier is held by one of the grippers, it remains open because of a spring. If a carrier has to be transferred, the two Turtlebots involved will drive against each other, with the carrier pushing against the moveable plate of the gripper. The force of the spring will be overcome, causing the fingers of the gripper to close. When the carrier is securely held, a spring-tensioned, servo-operated mechanical latch will lock the gripper. Consecutively, the latch on the other Turtlebot will be unlocked, completing the transfer.
 
-![alt tekst](https://raw.githubusercontent.com/BasJ93/MinorAR_MultiRobot/master/Documentation/Voortgang%20TITS/IMAG0036.jpg!)
+![alt tekst](https://raw.githubusercontent.com/BasJ93/MinorAR_MultiRobot/master/Documentation/Voortgang%20TITS/IMAG0036.jpg)
 
 [[File:example.jpg|link=raw.githubusercontent.com/BasJ93/MinorAR_MultiRobot/master/Documentation/Voortgang%20TITS/IMAG0036.jpg]]
 
