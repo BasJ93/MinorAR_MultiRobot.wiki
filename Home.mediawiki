@@ -1,6 +1,7 @@
 =Multirobot Logistics=
 Fontys Minor Adaptive Robotics 2017
 
+
 ==Problem description==
 
 One of the problems in Industry 4.0 is the just-in-time delivery of products or parts to assembly stations or for shipping to the customer. Due to the nature of Industry 4.0, low volume high complexity products, conventional assembly procedures do not meet the requirements for this new work flow. Having a big warehouse full of assembled products or parts are not cost-effective in this situation. By using small mobile robots capable of transporting singular or small quantities of parts or products, the throughput can be maintained, combined with the flexibility required by Industry 4.0.
@@ -16,3 +17,6 @@ The hardware design details can be found on the [[hardware|Hardware]] page.
 ==Software==
 
 In this implementation of the project, the robots have the autonomy and the authority to make decisions based on the received requests and the data from each other. To this point custom software has been developed which is discussed on the [[software|Software]] page.
+
+
+There is also a paper available about this minor. For the paper click the following link 
