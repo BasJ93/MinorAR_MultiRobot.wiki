@@ -20,4 +20,4 @@ In this implementation of the project, the robots have the autonomy and the auth
 
 
 
-There is also a paper available about this minor. For the paper click the following link ' [[paper| https://github.com/BasJ93/MinorAR_MultiRobot/blob/master/Documentation/Paper/paper_multirobot_logistics.pdf]]'
+There is also a paper available about this minor. For the paper click the following link ' [[paper| https://github.com/BasJ93/MinorAR_MultiRobot/blob/master/Documentation/Paper/paper_multirobot_logistics.pdf]]'.
