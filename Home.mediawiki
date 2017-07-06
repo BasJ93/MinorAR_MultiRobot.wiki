@@ -19,4 +19,5 @@ The hardware design details can be found on the [[hardware|Hardware]] page.
 In this implementation of the project, the robots have the autonomy and the authority to make decisions based on the received requests and the data from each other. To this point custom software has been developed which is discussed on the [[software|Software]] page.
 
 
-There is also a paper available about this minor. For the paper click the following link 
+
+There is also a paper available about this minor. For the paper click the following link ' [[paper| https://github.com/BasJ93/MinorAR_MultiRobot/blob/master/Documentation/Paper/paper_multirobot_logistics.pdf]]'
