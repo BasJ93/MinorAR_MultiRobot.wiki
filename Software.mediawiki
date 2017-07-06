@@ -45,3 +45,6 @@ Written in C++ and based on a multi-threaded design, the software is build on to
 *The product choosing between robots can be optimized. This can be done to let the robots communicate with each other who will take how many of each product and if there is a product that has to be split they tell each other this and compromise who takes how many products for that specific location.
 
 ===Real world test===
+
+*Multimaster-fkie requires the masters not to have nodes with the same name. This means that the robots have to be namespaced. It is recommended to research this further or build a custom solution to share the required data.
+*If the modified turtlebots are used, the URDF needs to be modified to represent the turtlebot correctly.
