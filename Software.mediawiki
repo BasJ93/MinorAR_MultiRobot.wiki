@@ -10,8 +10,8 @@ The software is designed to run in a ROS multimaster environment. This means tha
 
 ==Demo Videos==
 These videos show the progress made with the software in simulation.
-[[https://youtu.be/be-8dIRBMUs|https://img.youtube.com/vi/be-8dIRBMUs/0.jpg]]
-[[https://youtu.be/l7FHjFVTJ4Y|https://img.youtube.com/vi/l7FHjFVTJ4Y/0.jpg]]
+[[https://img.youtube.com/vi/be-8dIRBMUs/0.jpg|https://youtu.be/be-8dIRBMUs]]
+[[https://img.youtube.com/vi/l7FHjFVTJ4Y/0.jpg|https://youtu.be/l7FHjFVTJ4Y]]
 
 ==Prerequisites==
 
