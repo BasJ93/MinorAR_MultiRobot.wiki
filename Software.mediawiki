@@ -10,6 +10,7 @@ The software is designed to run in a ROS multimaster environment. This means tha
 
 ==Demo Videos==
 These videos show the progress made with the software in simulation.
+
 This video was used for the first pitch:
 [https://youtu.be/be-8dIRBMUs [[https://img.youtube.com/vi/be-8dIRBMUs/0.jpg]]]
 
