@@ -19,6 +19,8 @@ When no carrier is held by one of the grippers, it remains open because of a spr
 
 To make the alignment of two Turtlebots as easy as possible, each storage is able to rotate on its own. This was achieved by placing the multiple grippers on a Lazy Susan bearing. Rotation of the storage is actuated by a Nema 14 stepper motor, which is also put on the bearing. A gear is put onto the shaft of the Nema 14, which connects with a larger gear located in the middle of the supporting plate. With this construction, the entire storage can rotate 360 degrees. To make sure the electric wiring does not become tangled, a slip ring is used that connects the wires through the supporting plate to the power supply and/or Arduino.
 
+[[File:example.jpg|link=https://raw.githubusercontent.com/BasJ93/MinorAR_MultiRobot/master/Documentation/Voortgang%20TITS/Vastmaaksysteem.png]]
+
 ==Control==
 
 The system is controlled by an Arduino UNO. Power for this is supplied by the Turtlebot’s battery. 
