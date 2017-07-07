@@ -8,6 +8,11 @@ This software package aims to implement the decentralized control system for a s
 
 The software is designed to run in a ROS multimaster environment. This means that each robot, (un)load point and the system interface run a ROS master, and specified topic are synced between these master systems. Using these topics exchange messages containing commands for the robots, e.g. move there and pick up this object, or responses sharing data between the robots, e.g. I have this amount of free space and I'm this far away from that point.
 
+==Demo Videos==
+These videos show the progress made with the software in simulation.
+[[https://youtu.be/be-8dIRBMUs|https://img.youtube.com/vi/be-8dIRBMUs/0.jpg]]
+[[https://youtu.be/l7FHjFVTJ4Y|https://img.youtube.com/vi/l7FHjFVTJ4Y/0.jpg]]
+
 ==Prerequisites==
 
 *Ubuntu 14.04 + ROS Indigo
