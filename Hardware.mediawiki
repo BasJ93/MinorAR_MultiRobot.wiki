@@ -1,6 +1,9 @@
 =Hardware=
 
+The hardware decisions in this project were made with a morfological chart. Each possible solution was given scores on several points, the solutions with the highest scores were chosen. These solutions and the scores can be found [[here | https://github.com/BasJ93/MinorAR_MultiRobot/blob/master/Documentation/Concept%20choice/Morfologische%20kaart%20rating.xlsx]].
 The hardware for this project was designed to be able to transfer carriers between Turtlebots. These were used to make sure the gripper could be designed to be great at securing 1 shape, instead of having to be able to pick up a multitude of different components. These carriers could contain any number of different components of products. 
+
+
 
 ==Changes to the Turtlebot==
 
