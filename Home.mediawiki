@@ -10,6 +10,10 @@ One of the problems in Industry 4.0 is the just-in-time delivery of products or 
 ==Implementation==
 This implementation seeks to avoid using a fleet manager, and gives the robots the ability to choose which commands to complete. By using a heterogeneous "swarm" of robots this implementation seeks to provide a decentralized system to transport a diverse set of products, in which the robots have the capability to accept or decline orders based on the requirements for the order. The system attempts to optimize the product flow in time, by having the robot closest to the pick-up location and the required space available pick up the order.
 
+==Demo==
+
+[https://youtu.be/pdbYoDuyHpc  [[https://img.youtube.com/vi/pdbYoDuyHpc/0.jpg]]]
+
 ==Hardware==
 
 The hardware design details can be found on the [[hardware|Hardware]] page.
