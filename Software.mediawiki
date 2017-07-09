@@ -19,7 +19,8 @@ This video was used for the second pitch:
 
 This video show the final product in simulation:
 
-@TODO video
+[https://youtu.be/pdbYoDuyHpc [[https://img.youtube.com/vi/pdbYoDuyHpc/0.jpg]]]
+
 
 ==Prerequisites==
 
